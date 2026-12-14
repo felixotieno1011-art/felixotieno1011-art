@@ -7,7 +7,7 @@ I build full-stack security infrastructure — from zero-trust API gateways and 
 I don't just write code; I build systems, secure them, attempt to break them, and document the entire process.
 
 📫 **Let's connect:** 
-[🌐 My Portfolio](https://felix-portfolio-felix-933a.vercel.app) &nbsp;|&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/felix-otieno-967b46392) &nbsp;|&nbsp; [📧 Email](mailto:felixotieno1011@gmail.com)
+[🌐 My Portfolio](https://felix-otieno.vercel.app) &nbsp;|&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/felix-otieno-967b46392) &nbsp;|&nbsp; [📧 Email](mailto:felixotieno1011@gmail.com)
 
 ---
 
