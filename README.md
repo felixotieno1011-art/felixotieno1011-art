@@ -1,6 +1,6 @@
 # Hi, I'm Felix Otieno 👋
 
-### Security Engineer & Backend Developer
+### Junior Backend & Cybersecurity Engineer
 
 I build full-stack security infrastructure — from zero-trust API gateways and infrastructure-as-code honeypot pipelines, to real-time SIEM dashboards and AI-driven threat analysis tools.
 
@@ -34,13 +34,15 @@ I don't just write code; I build systems, secure them, attempt to break them, an
 
 ### 🚀 Featured Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[FelChat](https://github.com/felixotieno1011-art/felchat)** | AI-powered security assistant with CVE search (pgvector RAG) and prompt injection defense. | FastAPI, PostgreSQL, Redis, Groq |
-| **[Zero-Trust API Gateway](https://github.com/felixotieno1011-art/zero-trust-gateway)** | Reverse proxy with JWT auth, custom WAF, and Redis rate limiting. 69 passing tests. | Node.js, Redis, JWT |
-| **[Cloud-Native SIEM](https://github.com/felixotieno1011-art/cloud-native-siem)** | Streams logs over WebSockets and visualizes security alerts on a React dashboard. | Python, FastAPI, React |
-| **[DevSecOps Honeypot](https://github.com/felixotieno1011-art/honeypot-factory)** | IaC pipeline deploying a Cowrie SSH honeypot via Ansible and GitHub Actions. | Ansible, Docker, Actions |
-| **[Recon Platform](https://github.com/felixotieno1011-art/recon-platform)** | Automated vulnerability scanner with strict scope enforcement. 24 passing tests. | Starlette, Redis, React, SQLite |
+| # | Project | Description | Technologies / Focus |
+|---|---------|-------------|----------------------|
+| 01 | **[FelChat](https://github.com/felixotieno1011-art/felchat)** | AI-powered security assistant with CVE search, vulnerability intelligence, RAG and security log analysis. | Python, FastAPI, PostgreSQL, pgvector, Redis, Groq |
+| 02 | **[Felpesa](https://github.com/felixotieno1011-art/felpesa)** | Digital wallet sandbox featuring wallet management, transfers, Paybill, Till, airtime, PIN payments, live inbox and double-entry ledger. | Fintech, Backend Engineering, Transaction Security |
+| 03 | **[Zero-Trust API Gateway](https://github.com/felixotieno1011-art/zero-trust-gateway)** | Reverse proxy with JWT authentication, custom WAF and Redis rate limiting. 69 passing tests. | Node.js, Redis, JWT |
+| 04 | **[Cloud-Native SIEM](https://github.com/felixotieno1011-art/cloud-native-siem)** | Streams logs over WebSockets and visualizes security alerts on a React dashboard. | Python, FastAPI, React |
+| 05 | **[DevSecOps Honeypot](https://github.com/felixotieno1011-art/honeypot-factory)** | Infrastructure-as-code pipeline deploying a Cowrie SSH honeypot via Ansible and GitHub Actions. | Ansible, Docker, GitHub Actions |
+| 06 | **[Recon Platform](https://github.com/felixotieno1011-art/recon-platform)** | Automated vulnerability scanner with strict scope enforcement. 24 passing tests. | Starlette, Redis, React, SQLite |
+
 
 ---
 
